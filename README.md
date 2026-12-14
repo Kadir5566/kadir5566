@@ -11,7 +11,6 @@
 - 🎓 Student at **Samsun University**
 - ⚙️ Focused on **Backend Development** using **C# & .NET Core**, building clean, scalable, and maintainable APIs
 - 🤖 Passionate about **Artificial Intelligence** and **Machine Learning**, exploring data-driven solutions
-- 🚀 Committed to continuous learning, clean architecture, and building impactful software
 
 ---
 
@@ -41,8 +40,7 @@
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Kadir5566&show_icons=true&theme=tokyonight&hide_border=true" alt="Kadir's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kadir5566&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</div>
+ 
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kadir5566&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
@@ -50,15 +48,13 @@
 
 ---
 
-### 📬 Connect with Me
 
 <div align="center">
   <a href="mailto:cakiroglukadir617@gmail.com">
     <img src="https://img.shields.io/badge/Email-cakiroglukadir617%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://linkedin.com">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+    
 </div>
 
 ---
