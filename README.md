@@ -53,12 +53,9 @@
   <a href="mailto:cakiroglukadir617@gmail.com">
     <img src="https://img.shields.io/badge/Email-cakiroglukadir617%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://linkedin.com">
+  
     
 </div>
 
 ---
 
-<div align="center">
-  <i>"Constantly learning, building, and exploring new horizons."</i>
-</div>
