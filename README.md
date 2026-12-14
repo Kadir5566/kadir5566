@@ -1,10 +1,5 @@
 # 👋 Hi There, I'm Kadir Çakıroğlu!
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Kadir%20Çakıroğlu&fontSize=48&fontAlignY=35&desc=AI%20%26%20Machine%20Learning%20%7C%20Backend%20Developer%20(.NET)&descFontSize=20&descAlignY=60" width="100%"/>
-</div>
-
----
 
 ### 👨‍💻 About Me
 
@@ -36,17 +31,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Kadir5566&show_icons=true&theme=tokyonight&hide_border=true" alt="Kadir's GitHub Stats" height="165" />
- 
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Kadir5566&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
 
 
 <div align="center">
