@@ -1,13 +1,3 @@
-# 👋 Hi There, I'm Kadir Çakıroğlu!
-
-
-### 👨‍💻 About Me
-
-- 🎓 Student at **Samsun University**
-- ⚙️ Focused on **Backend Development** using **C# & .NET Core**, building clean, scalable, and maintainable APIs
-- 🤖 Passionate about **Artificial Intelligence** and **Machine Learning**, exploring data-driven solutions
-
----
 
 ### 🛠️ Tech Stack
 
